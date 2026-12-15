@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>age detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Age detector 2000</h1>
+    </header>
+    <section>
+        <div>
+            <p>year of birth: <input type="number" name="ano" id="ano" min="0"></p>
+            <p>gender: <input type="radio" name="gender" id="mas" checked><label for="mas">male</label><input type="radio" name="gender" id="fem"><label for="fem">female</label></p>
+            <p><input type="button" value="send" onclick="verify()"></p>
+        </div>
+        <div id="res">
+            answer the questions above
+        </div>
+    </section>
+</body>
+<script src="age.js"></script>
+<footer>&copy; lucas ramone</footer>
+</html>

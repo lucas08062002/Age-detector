@@ -1,0 +1,26 @@
+body{
+    background: lightsalmon;
+    font: normal 16pt arial;
+}
+header{
+    color: white;
+    text-align: center;
+}
+section{
+    background: white;
+    border-radius: 10pt;
+    padding: 20px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+div{
+    text-align: center;
+}
+footer{
+    position: relative;
+    color: white;
+    text-align: center;
+    font-style: oblique;
+    top: 10px;
+}
